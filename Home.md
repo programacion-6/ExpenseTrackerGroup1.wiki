@@ -8,13 +8,13 @@ The API adheres to RESTful standards with a clear separation of concerns, levera
 
 ### Objectives:
 - Develop a secure and user-friendly API to manage expenses and income.
-- Provide financial insights and monthly summaries.
+- Provide financial insights.
 - Implement a robust user authentication system using JWT.
 
 ### Deliverables:
 - A fully functional REST API for tracking expenses and income.
 - User authentication and password reset features.
-- Budgeting system with alerts and summaries.
+- Budgeting system with alerts.
 - Auto-generated API documentation using Swagger.
 
 ## Tools and Technologies
