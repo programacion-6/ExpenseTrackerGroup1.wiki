@@ -22,7 +22,6 @@ The API adheres to RESTful standards with a clear separation of concerns, levera
 - **C#**: The main programming language used for writing the backend of the application.
 - **Dapper**: A lightweight ORM used for efficient data access and querying with SQL, integrated with PostgreSQL.
 - **ASP.NET Core**: For building the RESTful API.
-- **Entity Framework Core**: For database integration and data persistence.
 - **JWT Authentication**: To manage user authentication securely.
 - **Swagger**: For auto-generating API documentation.
 - **PostgreSQL**: For storing users, expenses, and incomes.
