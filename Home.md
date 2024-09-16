@@ -1,6 +1,6 @@
 Welcome to the ExpenseTrackerGroup1 wiki!
 
-The Expense Tracker API is a RESTful API built using ASP.NET Core. It allows users to track their income, expenses, and generate financial insights. The API provides user authentication, budgeting domain logic, and advanced features such as monthly summaries, savings goals, and expense categorization.
+The Expense Tracker API is a RESTful API built using ASP.NET Core. It allows users to track their income, expenses, and generate financial insights. The API provides user authentication, budgeting domain logic, and advanced features such as savings goals and expense categorization.
 
 The API adheres to RESTful standards with a clear separation of concerns, leveraging Entity Framework Core for database integration and persistence.
 
