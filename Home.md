@@ -24,7 +24,7 @@ The API adheres to RESTful standards with a clear separation of concerns, levera
 - **JWT Authentication**: To manage user authentication securely.
 - **Swagger**: For auto-generating API documentation.
 - **SQL Server/MySQL/PostgreSQL**: For storing users, expenses, and incomes.
-- **Trello**: 
+- **Trello**: Organization table.
 
 ## Functional Requirements
 
