@@ -23,7 +23,7 @@ The API adheres to RESTful standards with a clear separation of concerns, levera
 - **Entity Framework Core**: For database integration and data persistence.
 - **JWT Authentication**: To manage user authentication securely.
 - **Swagger**: For auto-generating API documentation.
-- **SQL Server/MySQL/PostgreSQL**: For storing users, expenses, and incomes.
+- **PostgreSQL**: For storing users, expenses, and incomes.
 - **Trello**: Organization table.
 
 ## Functional Requirements
